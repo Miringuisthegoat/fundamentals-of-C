@@ -1,0 +1,1 @@
+The names are the same (case-insensitive)
